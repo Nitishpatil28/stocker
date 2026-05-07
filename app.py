@@ -11,7 +11,7 @@ app.secret_key = "stocker_secret_2024"
 
 # ================= AWS CONFIGURATION (IAM ROLE) =================
 
-AWS_REGION = "ap-south-1"
+AWS_REGION = "ap-southeast-2"
 
 # Use IAM Role attached to EC2
 session_aws = boto3.Session(region_name=AWS_REGION)
